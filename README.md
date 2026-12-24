@@ -209,4 +209,4 @@ To check, add `--network none` to the `docker run` line. The tool still works.
 
 ## License
 
-MIT NON-AI. See [LICENSE](./LICENSE).
+MIT. See [LICENSE](./LICENSE).
